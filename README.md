@@ -6,6 +6,16 @@ Built for the **Code A Nova Full Stack Development Internship**.
 
 ---
 
+## Screenshots
+
+### Main Dashboard
+![TaskFlow Dashboard](docs/screenshots/dashboard.jpg)
+
+### Real-Time Kanban Board
+![TaskFlow Kanban Board](docs/screenshots/kanban-board.jpg)
+
+---
+
 ## Tech Stack
 
 | Layer | Technology |
